@@ -1,12 +1,12 @@
-Welcome to the News.Porche Wiki!
+# Welcome to the News.Porche Wiki!
 
 
 
 [Mobile!](https://www.adball.online)
 
-![MALIEK](https://games.googleapis.com/games/v1/metagameConfig)
+[MALIEK!](https://games.googleapis.com/games/v1/metagameConfig)
 
-`<style amp-custom>
+<style amp-custom>
     :root {
       --space-2: 1rem;   /* 16px */
       --space-3: 1.5rem; /* 24px */
@@ -52,4 +52,4 @@ Welcome to the News.Porche Wiki!
       align-items: center;
       padding: var(--space-3);
     }
-  </style> `
+  </style>
